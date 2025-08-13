@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Silly Story Generator</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            text-align: center;
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #ff4f81;
+            text-shadow: 2px 2px #ffc0cb;
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            display: inline-block;
+        }
+
+        label {
+            font-size: 1.2rem;
+            color: #444;
+            margin-right: 10px;
+        }
+
+        input {
+            padding: 10px;
+            border: 2px solid #ff4f81;
+            border-radius: 10px;
+            font-size: 1rem;
+            outline: none;
+            width: 200px;
+        }
+
+        input:focus {
+            border-color: #ff9900;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            font-size: 1.1rem;
+            background: linear-gradient(45deg, #ff4f81, #ff9900);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+        }
+
+        .story {
+            background: white;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 15px;
+            max-width: 500px;
+            line-height: 1.5;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1> Silly Story Generator </h1>
+
+    <div class="input-group">
+        <label for="customname">Enter a name:</label>
+        <input type="text" id="customname" placeholder="e.g. John Doe">
+        <br>
+        <button class="randomize">Generate Story</button>
+    </div>
+
+    <div class="story"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
